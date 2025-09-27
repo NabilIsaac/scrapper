@@ -1,0 +1,134 @@
+2025-09-27 19:24:22,816 - batch_processor - INFO - Batch processor initialized. Log file: logs/batch_processing_20250927_192422.log
+2025-09-27 19:24:22,817 - batch_processor - INFO - Starting batch PDF processing
+2025-09-27 19:24:22,818 - pdf_scanner - INFO - Found 2 PDF files to process
+2025-09-27 19:24:22,818 - batch_processor - INFO - Found 2 PDF files to process
+2025-09-27 19:24:22,818 - batch_processor - INFO - Processing file 1/2: Akpeteshie Act 1961.pdf
+2025-09-27 19:24:22,818 - batch_processor - INFO - Processing: Akpeteshie Act 1961.pdf
+2025-09-27 19:24:22,818 - ocr_processor - INFO - Processing PDF: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:24:22,818 - ocr_processor - INFO - Converting PDF to images: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:24:24,032 - ocr_processor - INFO - Converted 6 pages to images
+2025-09-27 19:24:24,032 - ocr_processor - INFO - Processing page 1/6
+2025-09-27 19:24:25,239 - ocr_processor - INFO - Processing page 2/6
+2025-09-27 19:24:27,582 - ocr_processor - INFO - Processing page 3/6
+2025-09-27 19:24:29,347 - ocr_processor - INFO - Processing page 4/6
+2025-09-27 19:24:31,938 - ocr_processor - INFO - Processing page 5/6
+2025-09-27 19:24:34,138 - ocr_processor - INFO - Processing page 6/6
+2025-09-27 19:24:35,511 - ocr_processor - INFO - Extracted text preview: AKPETESHIE
+Act
+77
+ACT,
+1961
+77)
+(ACT
+(Repealed
+by
+154
+Act
+S.15)
+|
+i
+
+POG
+mn
+Act
+Akpeteshi
+Act,
+EON
+77°
+1961
+OF
+SECTIONS
+Section
+/
+akgeteshi”.
+Definition
+of
+*
+1.
+|
+Manufacture
+:
+|
+required
+for
+manufact...
+2025-09-27 19:24:35,544 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,558 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,572 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,585 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,601 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,615 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,630 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,644 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,658 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,674 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,688 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,705 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,720 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,734 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,748 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,763 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,777 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,790 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,806 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,819 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,834 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,847 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:35,855 - ocr_processor - INFO - Created text-only PDF: output_pdfs/Akpeteshie Act 1961_editable.pdf
+2025-09-27 19:24:35,856 - ocr_processor - INFO - Successfully processed: input_pdfs/Akpeteshie Act 1961.pdf -> output_pdfs/Akpeteshie Act 1961_editable.pdf
+2025-09-27 19:24:35,856 - batch_processor - INFO - ✓ Successfully processed: Akpeteshie Act 1961.pdf
+2025-09-27 19:24:35,856 - batch_processor - INFO - Progress: 50.0% (1/2)
+2025-09-27 19:24:35,856 - batch_processor - INFO - Processing file 2/2: prospectus30077.pdf
+2025-09-27 19:24:35,856 - batch_processor - INFO - Processing: prospectus30077.pdf
+2025-09-27 19:24:35,857 - ocr_processor - INFO - Processing PDF: input_pdfs/prospectus30077.pdf
+2025-09-27 19:24:35,857 - ocr_processor - INFO - Converting PDF to images: input_pdfs/prospectus30077.pdf
+2025-09-27 19:24:36,495 - ocr_processor - INFO - Converted 6 pages to images
+2025-09-27 19:24:36,496 - ocr_processor - INFO - Processing page 1/6
+2025-09-27 19:24:39,828 - ocr_processor - INFO - Processing page 2/6
+2025-09-27 19:24:43,100 - ocr_processor - INFO - Processing page 3/6
+2025-09-27 19:24:46,492 - ocr_processor - INFO - Processing page 4/6
+2025-09-27 19:24:48,960 - ocr_processor - INFO - Processing page 5/6
+2025-09-27 19:24:51,607 - ocr_processor - INFO - Processing page 6/6
+2025-09-27 19:24:54,335 - ocr_processor - INFO - Extracted text preview: ST.
+SENIOR
+HIGH
+SCHOOL,
+ADOAGYIRI
+NSAWAM
+-
+2025/26
+ACADEMIC
+YEAR
+NATIONAL
+PROSPECTUS
+FOR
+ALL
+STUDENTS
+(BOTH
+DAY)
+BOARDERS
+AND
+(school's
+specification)
+(White
+Boys)
+2
+Pair
+of
+Socks
+for
+Girls
+and
+Black
+...
+2025-09-27 19:24:54,361 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:54,376 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:54,391 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:54,420 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:54,449 - ocr_processor - WARNING - Text exceeds page height, creating additional page
+2025-09-27 19:24:54,470 - ocr_processor - INFO - Created text-only PDF: output_pdfs/prospectus30077_editable.pdf
+2025-09-27 19:24:54,470 - ocr_processor - INFO - Successfully processed: input_pdfs/prospectus30077.pdf -> output_pdfs/prospectus30077_editable.pdf
+2025-09-27 19:24:54,472 - batch_processor - INFO - ✓ Successfully processed: prospectus30077.pdf
+2025-09-27 19:24:54,472 - batch_processor - INFO - Progress: 100.0% (2/2)
+2025-09-27 19:24:54,474 - batch_processor - INFO - Processing report saved: logs/processing_report_20250927_192454.json
+2025-09-27 19:24:54,477 - batch_processor - INFO - Batch processing completed

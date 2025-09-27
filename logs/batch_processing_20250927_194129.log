@@ -1,0 +1,109 @@
+2025-09-27 19:41:29,233 - batch_processor - INFO - Batch processor initialized. Log file: logs/batch_processing_20250927_194129.log
+2025-09-27 19:41:29,233 - batch_processor - INFO - Starting batch PDF processing
+2025-09-27 19:41:29,234 - pdf_scanner - INFO - Found 2 PDF files to process
+2025-09-27 19:41:29,234 - batch_processor - INFO - Found 2 PDF files to process
+2025-09-27 19:41:29,234 - batch_processor - INFO - Processing file 1/2: Akpeteshie Act 1961.pdf
+2025-09-27 19:41:29,234 - batch_processor - INFO - Processing: Akpeteshie Act 1961.pdf
+2025-09-27 19:41:29,234 - ocr_processor - INFO - Processing PDF: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:41:29,234 - ocr_processor - INFO - Converting PDF to images: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:41:30,379 - ocr_processor - INFO - Converted 6 pages to images
+2025-09-27 19:41:30,379 - ocr_processor - INFO - Processing page 1/6
+2025-09-27 19:41:31,320 - ocr_processor - INFO - Processing page 2/6
+2025-09-27 19:41:32,239 - ocr_processor - INFO - Processing page 3/6
+2025-09-27 19:41:33,632 - ocr_processor - INFO - Processing page 4/6
+2025-09-27 19:41:35,334 - ocr_processor - INFO - Processing page 5/6
+2025-09-27 19:41:37,187 - ocr_processor - INFO - Processing page 6/6
+2025-09-27 19:41:38,225 - ocr_processor - INFO - Extracted text preview: AKPETESHIE
+Act
+77
+ACT,
+1961
+77)
+(ACT
+(Repealed
+by
+154
+Act
+S.15)
+|
+i
+
+POG
+mn
+Act
+Akpeteshi
+Act,
+EON
+77°
+1961
+OF
+SECTIONS
+Section
+/
+akgeteshi”.
+Definition
+of
+*
+1.
+|
+Manufacture
+:
+|
+required
+for
+manufact...
+2025-09-27 19:41:38,225 - ocr_processor - INFO - Created 1101 lines of text for formatting
+2025-09-27 19:41:38,550 - ocr_processor - INFO - Created text-only PDF: output_pdfs/Akpeteshie Act 1961_editable.pdf
+2025-09-27 19:41:38,550 - ocr_processor - INFO - Successfully processed: input_pdfs/Akpeteshie Act 1961.pdf -> output_pdfs/Akpeteshie Act 1961_editable.pdf
+2025-09-27 19:41:38,550 - batch_processor - INFO - ✓ Successfully processed: Akpeteshie Act 1961.pdf
+2025-09-27 19:41:38,551 - batch_processor - INFO - Progress: 50.0% (1/2)
+2025-09-27 19:41:38,551 - batch_processor - INFO - Processing file 2/2: prospectus30077.pdf
+2025-09-27 19:41:38,551 - batch_processor - INFO - Processing: prospectus30077.pdf
+2025-09-27 19:41:38,551 - ocr_processor - INFO - Processing PDF: input_pdfs/prospectus30077.pdf
+2025-09-27 19:41:38,551 - ocr_processor - INFO - Converting PDF to images: input_pdfs/prospectus30077.pdf
+2025-09-27 19:41:39,023 - ocr_processor - INFO - Converted 6 pages to images
+2025-09-27 19:41:39,023 - ocr_processor - INFO - Processing page 1/6
+2025-09-27 19:41:41,203 - ocr_processor - INFO - Processing page 2/6
+2025-09-27 19:41:42,947 - ocr_processor - INFO - Processing page 3/6
+2025-09-27 19:41:45,226 - ocr_processor - INFO - Processing page 4/6
+2025-09-27 19:41:47,661 - ocr_processor - INFO - Processing page 5/6
+2025-09-27 19:41:49,311 - ocr_processor - INFO - Processing page 6/6
+2025-09-27 19:41:50,616 - ocr_processor - INFO - Extracted text preview: ST.
+SENIOR
+HIGH
+SCHOOL,
+ADOAGYIRI
+NSAWAM
+-
+2025/26
+ACADEMIC
+YEAR
+NATIONAL
+PROSPECTUS
+FOR
+ALL
+STUDENTS
+(BOTH
+DAY)
+BOARDERS
+AND
+(school's
+specification)
+(White
+Boys)
+2
+Pair
+of
+Socks
+for
+Girls
+and
+Black
+...
+2025-09-27 19:41:50,617 - ocr_processor - INFO - Created 260 lines of text for formatting
+2025-09-27 19:41:50,691 - ocr_processor - INFO - Created text-only PDF: output_pdfs/prospectus30077_editable.pdf
+2025-09-27 19:41:50,691 - ocr_processor - INFO - Successfully processed: input_pdfs/prospectus30077.pdf -> output_pdfs/prospectus30077_editable.pdf
+2025-09-27 19:41:50,691 - batch_processor - INFO - ✓ Successfully processed: prospectus30077.pdf
+2025-09-27 19:41:50,691 - batch_processor - INFO - Progress: 100.0% (2/2)
+2025-09-27 19:41:50,692 - batch_processor - INFO - Processing report saved: logs/processing_report_20250927_194150.json
+2025-09-27 19:41:50,692 - batch_processor - INFO - Batch processing completed

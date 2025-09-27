@@ -1,0 +1,21 @@
+2025-09-27 19:11:52,474 - batch_processor - INFO - Batch processor initialized. Log file: logs/batch_processing_20250927_191152.log
+2025-09-27 19:11:52,474 - batch_processor - INFO - Starting batch PDF processing
+2025-09-27 19:11:52,475 - pdf_scanner - INFO - Found 1 PDF files to process
+2025-09-27 19:11:52,475 - batch_processor - INFO - Found 1 PDF files to process
+2025-09-27 19:11:52,475 - batch_processor - INFO - Processing file 1/1: Akpeteshie Act 1961.pdf
+2025-09-27 19:11:52,475 - batch_processor - INFO - Processing: Akpeteshie Act 1961.pdf
+2025-09-27 19:11:52,475 - ocr_processor - INFO - Processing PDF: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:11:52,475 - ocr_processor - INFO - Converting PDF to images: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:11:53,861 - ocr_processor - INFO - Converted 6 pages to images
+2025-09-27 19:11:53,861 - ocr_processor - INFO - Processing page 1/6
+2025-09-27 19:11:55,012 - ocr_processor - INFO - Processing page 2/6
+2025-09-27 19:11:56,198 - ocr_processor - INFO - Processing page 3/6
+2025-09-27 19:11:57,711 - ocr_processor - INFO - Processing page 4/6
+2025-09-27 19:11:59,685 - ocr_processor - INFO - Processing page 5/6
+2025-09-27 19:12:02,037 - ocr_processor - INFO - Processing page 6/6
+2025-09-27 19:12:03,528 - ocr_processor - INFO - Created text-only PDF: output_pdfs/Akpeteshie Act 1961_editable.pdf
+2025-09-27 19:12:03,529 - ocr_processor - INFO - Successfully processed: input_pdfs/Akpeteshie Act 1961.pdf -> output_pdfs/Akpeteshie Act 1961_editable.pdf
+2025-09-27 19:12:03,530 - batch_processor - INFO - ✓ Successfully processed: Akpeteshie Act 1961.pdf
+2025-09-27 19:12:03,530 - batch_processor - INFO - Progress: 100.0% (1/1)
+2025-09-27 19:12:03,531 - batch_processor - INFO - Processing report saved: logs/processing_report_20250927_191203.json
+2025-09-27 19:12:03,531 - batch_processor - INFO - Batch processing completed

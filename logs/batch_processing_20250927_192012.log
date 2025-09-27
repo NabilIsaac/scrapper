@@ -1,0 +1,25 @@
+2025-09-27 19:20:12,529 - batch_processor - INFO - Batch processor initialized. Log file: logs/batch_processing_20250927_192012.log
+2025-09-27 19:20:12,529 - batch_processor - INFO - Starting batch PDF processing
+2025-09-27 19:20:12,529 - pdf_scanner - INFO - Found 2 PDF files to process
+2025-09-27 19:20:12,529 - batch_processor - INFO - Found 2 PDF files to process
+2025-09-27 19:20:12,529 - batch_processor - INFO - Processing file 1/2: Akpeteshie Act 1961.pdf
+2025-09-27 19:20:12,529 - batch_processor - INFO - Processing: Akpeteshie Act 1961.pdf
+2025-09-27 19:20:12,529 - batch_processor - INFO - Skipping already processed file: Akpeteshie Act 1961.pdf
+2025-09-27 19:20:12,529 - batch_processor - INFO - Progress: 50.0% (1/2)
+2025-09-27 19:20:12,529 - batch_processor - INFO - Processing file 2/2: prospectus30077.pdf
+2025-09-27 19:20:12,529 - batch_processor - INFO - Processing: prospectus30077.pdf
+2025-09-27 19:20:12,529 - ocr_processor - INFO - Processing PDF: input_pdfs/prospectus30077.pdf
+2025-09-27 19:20:12,530 - ocr_processor - INFO - Converting PDF to images: input_pdfs/prospectus30077.pdf
+2025-09-27 19:20:13,591 - ocr_processor - INFO - Converted 6 pages to images
+2025-09-27 19:20:13,592 - ocr_processor - INFO - Processing page 1/6
+2025-09-27 19:20:15,604 - ocr_processor - INFO - Processing page 2/6
+2025-09-27 19:20:17,374 - ocr_processor - INFO - Processing page 3/6
+2025-09-27 19:20:19,628 - ocr_processor - INFO - Processing page 4/6
+2025-09-27 19:20:21,135 - ocr_processor - INFO - Processing page 5/6
+2025-09-27 19:20:23,339 - ocr_processor - INFO - Processing page 6/6
+2025-09-27 19:20:24,644 - ocr_processor - INFO - Created text-only PDF: output_pdfs/prospectus30077_editable.pdf
+2025-09-27 19:20:24,644 - ocr_processor - INFO - Successfully processed: input_pdfs/prospectus30077.pdf -> output_pdfs/prospectus30077_editable.pdf
+2025-09-27 19:20:24,645 - batch_processor - INFO - ✓ Successfully processed: prospectus30077.pdf
+2025-09-27 19:20:24,645 - batch_processor - INFO - Progress: 100.0% (2/2)
+2025-09-27 19:20:24,645 - batch_processor - INFO - Processing report saved: logs/processing_report_20250927_192024.json
+2025-09-27 19:20:24,645 - batch_processor - INFO - Batch processing completed

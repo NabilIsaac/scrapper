@@ -1,0 +1,28 @@
+{
+  "processing_summary": {
+    "start_time": "2025-09-27T19:20:12.529314",
+    "end_time": "2025-09-27T19:20:24.645453",
+    "total_processing_time_seconds": 12.116139,
+    "total_files_found": 2,
+    "successfully_processed": 1,
+    "failed": 0,
+    "skipped": 1
+  },
+  "processed_files": [
+    {
+      "input": "input_pdfs/prospectus30077.pdf",
+      "output": "output_pdfs/prospectus30077_editable.pdf",
+      "timestamp": "2025-09-27T19:20:24.645325",
+      "status": "success"
+    }
+  ],
+  "failed_files": [],
+  "skipped_files": [
+    "input_pdfs/Akpeteshie Act 1961.pdf"
+  ],
+  "configuration": {
+    "input_directory": "input_pdfs",
+    "output_directory": "output_pdfs",
+    "log_directory": "logs"
+  }
+}

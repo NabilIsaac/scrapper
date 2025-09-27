@@ -1,0 +1,13 @@
+2025-09-27 19:03:33,516 - batch_processor - INFO - Batch processor initialized. Log file: logs/batch_processing_20250927_190333.log
+2025-09-27 19:03:33,516 - batch_processor - INFO - Starting batch PDF processing
+2025-09-27 19:03:33,517 - pdf_scanner - INFO - Found 1 PDF files to process
+2025-09-27 19:03:33,517 - batch_processor - INFO - Found 1 PDF files to process
+2025-09-27 19:03:33,517 - batch_processor - INFO - Processing file 1/1: Akpeteshie Act 1961.pdf
+2025-09-27 19:03:33,517 - batch_processor - INFO - Processing: Akpeteshie Act 1961.pdf
+2025-09-27 19:03:33,517 - ocr_processor - INFO - Processing PDF: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:03:33,517 - ocr_processor - INFO - Converting PDF to images: input_pdfs/Akpeteshie Act 1961.pdf
+2025-09-27 19:03:33,528 - ocr_processor - ERROR - PDF to image conversion failed: Unable to get page count. Is poppler installed and in PATH?
+2025-09-27 19:03:33,528 - batch_processor - ERROR - ✗ Failed to process: Akpeteshie Act 1961.pdf
+2025-09-27 19:03:33,528 - batch_processor - INFO - Progress: 100.0% (1/1)
+2025-09-27 19:03:33,529 - batch_processor - INFO - Processing report saved: logs/processing_report_20250927_190333.json
+2025-09-27 19:03:33,529 - batch_processor - INFO - Batch processing completed

@@ -1,0 +1,26 @@
+{
+  "processing_summary": {
+    "start_time": "2025-09-27T19:03:33.516990",
+    "end_time": "2025-09-27T19:03:33.528634",
+    "total_processing_time_seconds": 0.011644,
+    "total_files_found": 1,
+    "successfully_processed": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "processed_files": [],
+  "failed_files": [
+    {
+      "input": "input_pdfs/Akpeteshie Act 1961.pdf",
+      "timestamp": "2025-09-27T19:03:33.528544",
+      "status": "failed",
+      "error": "OCR processing failed"
+    }
+  ],
+  "skipped_files": [],
+  "configuration": {
+    "input_directory": "input_pdfs",
+    "output_directory": "output_pdfs",
+    "log_directory": "logs"
+  }
+}
